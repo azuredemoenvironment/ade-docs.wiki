@@ -1,5 +1,3 @@
-# Contributing
-
 Thank you for your interest in contributing to the Azure Demo Environment! While
 ADE is meant to be a quick-to-run solution, there is additional setup required
 if you want to contribute to the project.
