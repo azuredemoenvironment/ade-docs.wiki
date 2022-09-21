@@ -85,7 +85,7 @@ $AdeDir = 'C:/path/to/ade/repository/folder'
 docker run `
   -it --rm --name ade `
   -v /var/run/docker.sock:/var/run/docker.sock:rw `
-  -v "${$AdeDir}:/opt/ade" `
+  -v "$AdeDir`:/opt/ade" `
   -v "$AdeDir/profile.ps1:/root/.config/powershell/Microsoft.PowerShell_profile.ps1" `
   ghcr.io/azuredemoenvironment/ade/ade:latest
 ```
