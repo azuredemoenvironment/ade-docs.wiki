@@ -1,5 +1,3 @@
-# Azure Demo Environment
-
 The Azure Demo Environment, aka ADE, is a series of PowerShell Scripts, CLI
 Script, and Bicep ARM Templates that automatically generates an environment of
 Azure Resources and Services to an Azure Subscription. While not every Azure
