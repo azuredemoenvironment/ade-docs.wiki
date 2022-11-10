@@ -82,6 +82,7 @@ docker run \
   -it --rm --name ade \
   -v /var/run/docker.sock:/var/run/docker.sock:rw \
   -v /path/to/certificate/data/folder/yourcert.pfx:/opt/ade/data/wildcard.pfx \
+  -e TZ=YOURTIMEZONE \
   ghcr.io/azuredemoenvironment/ade/ade:latest
 ```
 
@@ -89,6 +90,9 @@ _Note: replace `/path/to/certificate/data/folder/yourcert.pfx` with an absolute
 path to your wildcard certificate. E.g., in Windows, it would be like
 `C:/Users/username/documents/certificates/yourcert.pfx`, or on macOS it would be
 `/users/username/Documents/certificates/yourcert.pfx`._
+
+_Note: replace `YOURTIMEZONE` with a standard
+[Linux timezone value](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones#List)._
 
 You now have the ADE Shell Environment! The Azure Demo Environment is deployed
 via PowerShell, ARM Templates, and Azure CLI commands, all conveniently wrapped
