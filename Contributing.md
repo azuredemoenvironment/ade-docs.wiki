@@ -68,12 +68,14 @@ to update the ADE directory variable to be the **full path** to the
 
 ```sh
 ADE_DIR="/path/to/ade/repository/folder"
+ADE_TZ="YOURTIMEZONE"
 
 docker run \
   -it --rm --name ade \
   -v /var/run/docker.sock:/var/run/docker.sock:rw \
   -v "$ADE_DIR:/opt/ade" \
   -v "$ADE_DIR/profile.ps1:/root/.config/powershell/Microsoft.PowerShell_profile.ps1" \
+  -e TZ="$TZ" \
   ghcr.io/azuredemoenvironment/ade/ade:latest
 ```
 
@@ -81,14 +83,19 @@ docker run \
 
 ```ps
 $AdeDir = 'C:/path/to/ade/repository/folder'
+$AdeTimeZone = 'YOURTIMEZONE'
 
 docker run `
   -it --rm --name ade `
   -v /var/run/docker.sock:/var/run/docker.sock:rw `
   -v "$AdeDir`:/opt/ade" `
   -v "$AdeDir/profile.ps1:/root/.config/powershell/Microsoft.PowerShell_profile.ps1" `
+  -e TZ="$AdeTimeZone" `
   ghcr.io/azuredemoenvironment/ade/ade:latest
 ```
+
+_Note: replace `YOURTIMEZONE` with a standard
+[Linux timezone value](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones#List)._
 
 ## Execute a Deployment
 
